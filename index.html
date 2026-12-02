@@ -252,13 +252,13 @@
             { id: 's9', name: '高级天赋石', qty: 10, icon: '🔮', price: 3000, limit: 1, maxLimit: 1, limitType: '本轮限购', reqTier: 7, quality: 'purple' }
           ],
           history: [
-            { room: '中级场', date: '7.05', win: true, oppName: '菠萝五个字', oppPower: '99w', delta: 30 },
-            { room: '中级场', date: '7.05', win: true, oppName: '清风徐来', oppPower: '85w', delta: 30 },
-            { room: '中级场', date: '7.05', win: true, oppName: '剑指苍穹', oppPower: '76w', delta: 20 },
-            { room: '中级场', date: '7.05', win: true, oppName: '星辰大海', oppPower: '62w', delta: 10 },
-            { room: '中级场', date: '7.05', win: false, oppName: '寂寞的雪糕', oppPower: '99w', delta: -50 },
-            { room: '中级场', date: '7.05', win: false, oppName: '暗夜猎手', oppPower: '105w', delta: -50 },
-            { room: '中级场', date: '7.04', win: true, oppName: '烈焰战神', oppPower: '58w', delta: 25 }
+            { room: '娱乐场', date: '7.05', win: true, oppName: '菠萝五个字', oppPower: '99w', oppCannon: '1000', delta: 30 },
+            { room: '娱乐场', date: '7.05', win: true, oppName: '清风徐来', oppPower: '85w', oppCannon: '1000', delta: 30 },
+            { room: '娱乐场', date: '7.05', win: true, oppName: '剑指苍穹', oppPower: '76w', oppCannon: '1000', delta: 30 },
+            { room: '巅峰场', date: '7.05', win: false, oppName: '寂寞的雪糕', oppPower: '99w', oppCannon: '10W', delta: -30 },
+            { room: '巅峰场', date: '7.05', win: false, oppName: '暗夜猎手', oppPower: '105w', oppCannon: '8W', delta: -30 },
+            { room: '巅峰场', date: '7.05', win: false, oppName: '星辰大海', oppPower: '92w', oppCannon: '10W', delta: -30 },
+            { room: '娱乐场', date: '7.04', win: true, oppName: '烈焰战神', oppPower: '58w', oppCannon: '1000', delta: 25 }
           ],
           historyPage: 1
         },
@@ -946,11 +946,12 @@
       state.gold += isWin ? 1000000 : 100000;
 
       state.arena.history.unshift({
-        room: b.roomLabel,
+        room: b.roomType === 'high' ? '巅峰场' : '娱乐场',
         date: '12.02',
         win: isWin,
         oppName: b.oppName,
         oppPower: '99w',
+        oppCannon: String(b.oppCannon || 1000),
         delta
       });
 
@@ -3435,7 +3436,7 @@
           <div class="w-full bg-white text-slate-900 rounded-2xl p-3.5 shadow-2xl border-2 border-slate-700 flex flex-col max-h-[82vh]">
             <div class="flex items-center justify-between mb-2">
               <div class="w-7"></div>
-              <h2 class="text-xl font-black">对战记录</h2>
+              <h2 class="text-xl font-black">挑战记录</h2>
               <button id="m-ahist-close" class="w-7 h-7 rounded-lg bg-rose-500 text-white font-black text-sm">✕</button>
             </div>
             <div class="flex-1 overflow-y-auto space-y-1.5 no-scrollbar">
@@ -3443,13 +3444,14 @@
                 <div class="border border-slate-400 rounded-lg px-2.5 py-1.5 flex items-center justify-between text-xs">
                   <div>
                     <div class="text-[10px] font-bold text-slate-500">${rec.room}</div>
-                    <div class="font-extrabold">${rec.date} <span class="${rec.win ? 'text-emerald-600' : 'text-rose-600'}">${rec.win ? '胜' : '败'}</span></div>
+                    <div class="font-extrabold">${rec.date} <span class="${rec.win ? 'text-emerald-600' : 'text-rose-600'}">${rec.win ? '胜' : '负'}</span></div>
                   </div>
                   <div class="flex items-center gap-1.5">
                     <span class="w-7 h-7 rounded border border-slate-400 bg-slate-100 flex items-center justify-center">😈</span>
                     <div>
                       <div class="font-bold">${rec.oppName}</div>
-                      <div class="text-[10px] text-slate-500">战力: ${rec.oppPower}</div>
+                      <div class="text-[10px] text-slate-500 leading-tight">战力：${rec.oppPower}</div>
+                      <div class="text-[10px] text-slate-700 font-bold leading-tight">炮口：${rec.oppCannon || '1000'}</div>
                     </div>
                   </div>
                   <div class="font-black ${rec.delta >= 0 ? 'text-emerald-600' : 'text-rose-600'}">
