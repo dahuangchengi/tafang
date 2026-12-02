@@ -176,8 +176,42 @@
             { id: 7, name: '黄金I阶', minPts: 3500, maxPts: 4000, icon: '🥇', reward: [{ name: '钻石', qty: 500, icon: '💎' }, { name: '竞技币', qty: 5000, icon: '🪙' }], buff: '竞技场挂机效率+30.0%', claimed: false }
           ],
           coins: 48269,
+          dailyCoinsEarned: 120,
+          dailyCoinsLimit: 500,
           selectedRoom: 'mid',
           poolRoom: 'mid',
+          roomData: {
+            mid: {
+              id: 'mid',
+              title: '娱乐匹配',
+              badge: '新手房',
+              reqPower: '档位：1W-5W',
+              reqGold: '金币要求：500W-1000W',
+              poolTotal: 999999999,
+              maxPct: '12%',
+              myRank: 420,
+              top3: [
+                { rank: 2, name: '小公主', power: '999W', badge: '👑', color: '#3b82f6', bg: 'from-sky-300 to-blue-500', avatar: '👧' },
+                { rank: 1, name: '大萝卜王子', power: '999W', badge: '🏆', color: '#f59e0b', bg: 'from-amber-300 to-orange-500', avatar: '🤴' },
+                { rank: 3, name: '魏斌将', power: '999W', badge: '🎖️', color: '#14b8a6', bg: 'from-teal-300 to-emerald-500', avatar: '🧔' }
+              ]
+            },
+            high: {
+              id: 'high',
+              title: '巅峰对决',
+              badge: '精英房',
+              reqPower: '档位要求：5W-10W',
+              reqGold: '金币要求：2000W-5000W',
+              poolTotal: 999999999,
+              maxPct: '20%',
+              myRank: 88,
+              top3: [
+                { rank: 2, name: '小笨猪', power: '1,280W', badge: '👑', color: '#3b82f6', bg: 'from-indigo-300 to-blue-600', avatar: '🧝‍♀️' },
+                { rank: 1, name: '李长安', power: '1,580W', badge: '🏆', color: '#f59e0b', bg: 'from-yellow-300 to-orange-500', avatar: '🧙‍♀️' },
+                { rank: 3, name: '拾贰', power: '1,120W', badge: '🎖️', color: '#14b8a6', bg: 'from-cyan-300 to-teal-500', avatar: '🥷' }
+              ]
+            }
+          },
           poolRecords: {
             mid: [
               { name: '菠萝五个字', time: '2026-11-26 16:10:47', target: '竞技中级场连胜', amount: 119999999, best: true },
@@ -193,16 +227,29 @@
               { name: '雷霆万钧', time: '2026-11-26 12:18:33', target: '击败深渊领主', amount: 54100000, best: false }
             ]
           },
+          specialPool: [
+            { id: 'sp1', name: '特惠锻造书', qty: 20, icon: '📜', price: 800, limit: 1, maxLimit: 1, quality: 'amber' },
+            { id: 'sp2', name: '特惠天赋石', qty: 15, icon: '💎', price: 1000, limit: 2, maxLimit: 2, quality: 'purple' },
+            { id: 'sp3', name: '特惠黄金罗盘', qty: 1, icon: '🧭', price: 1800, limit: 1, maxLimit: 1, quality: 'amber' },
+            { id: 'sp4', name: '特惠精灵木', qty: 25, icon: '🪵', price: 900, limit: 2, maxLimit: 2, quality: 'blue' },
+            { id: 'sp5', name: '特惠炼器石', qty: 40, icon: '🪨', price: 1200, limit: 1, maxLimit: 1, quality: 'purple' },
+            { id: 'sp6', name: '特惠职业经验', qty: 60, icon: '🟣', price: 750, limit: 2, maxLimit: 2, quality: 'blue' }
+          ],
+          dailySpecials: [
+            { id: 'sp1', name: '特惠锻造书', qty: 20, icon: '📜', price: 800, limit: 1, maxLimit: 1, quality: 'amber' },
+            { id: 'sp2', name: '特惠天赋石', qty: 15, icon: '💎', price: 1000, limit: 2, maxLimit: 2, quality: 'purple' },
+            { id: 'sp3', name: '特惠黄金罗盘', qty: 1, icon: '🧭', price: 1800, limit: 1, maxLimit: 1, quality: 'amber' }
+          ],
           shopItems: [
-            { id: 's1', name: '装备锻造书', qty: 10, icon: '📜', price: 1500, limit: 10, maxLimit: 10, reqTier: 0, quality: 'blue' },
-            { id: 's2', name: '随机职业经验', qty: 30, icon: '🟣', price: 1500, limit: 10, maxLimit: 10, reqTier: 0, quality: 'blue' },
-            { id: 's3', name: '精灵木', qty: 10, icon: '🪵', price: 1800, limit: 10, maxLimit: 10, reqTier: 2, quality: 'blue' },
-            { id: 's4', name: '白银罗盘', qty: 1, icon: '🧭', price: 2200, limit: 10, maxLimit: 10, reqTier: 3, quality: 'blue' },
-            { id: 's5', name: '天赋石', qty: 10, icon: '💎', price: 2000, limit: 10, maxLimit: 10, reqTier: 4, quality: 'blue' },
-            { id: 's6', name: '黄金罗盘', qty: 1, icon: '🧭', price: 3500, limit: 2, maxLimit: 2, reqTier: 6, quality: 'purple' },
-            { id: 's7', name: '金币', qty: 1000, icon: '🪙', price: 1200, limit: 10, maxLimit: 10, reqTier: 7, quality: 'blue' },
-            { id: 's8', name: '炼器石', qty: 30, icon: '🪨', price: 2500, limit: 20, maxLimit: 20, reqTier: 7, quality: 'blue' },
-            { id: 's9', name: '高级天赋石', qty: 10, icon: '🔮', price: 3000, limit: 10, maxLimit: 10, reqTier: 7, quality: 'purple' }
+            { id: 's1', name: '装备锻造书', qty: 10, icon: '📜', price: 1500, limit: 10, maxLimit: 10, limitType: '日限购', reqTier: 0, quality: 'blue' },
+            { id: 's2', name: '随机职业经验', qty: 30, icon: '🟣', price: 1500, limit: 10, maxLimit: 10, limitType: '日限购', reqTier: 0, quality: 'blue' },
+            { id: 's3', name: '精灵木', qty: 10, icon: '🪵', price: 1800, limit: 10, maxLimit: 10, limitType: '日限购', reqTier: 2, quality: 'blue' },
+            { id: 's4', name: '白银罗盘', qty: 1, icon: '🧭', price: 2200, limit: 5, maxLimit: 5, limitType: '月限购', reqTier: 3, quality: 'blue' },
+            { id: 's5', name: '天赋石', qty: 10, icon: '💎', price: 2000, limit: 5, maxLimit: 5, limitType: '月限购', reqTier: 4, quality: 'blue' },
+            { id: 's6', name: '黄金罗盘', qty: 1, icon: '🧭', price: 3500, limit: 2, maxLimit: 2, limitType: '月限购', reqTier: 6, quality: 'purple' },
+            { id: 's7', name: '金币', qty: 1000, icon: '🪙', price: 1200, limit: 3, maxLimit: 3, limitType: '本轮限购', reqTier: 7, quality: 'blue' },
+            { id: 's8', name: '炼器石', qty: 30, icon: '🪨', price: 2500, limit: 2, maxLimit: 2, limitType: '本轮限购', reqTier: 7, quality: 'blue' },
+            { id: 's9', name: '高级天赋石', qty: 10, icon: '🔮', price: 3000, limit: 1, maxLimit: 1, limitType: '本轮限购', reqTier: 7, quality: 'purple' }
           ],
           history: [
             { room: '中级场', date: '7.05', win: true, oppName: '菠萝五个字', oppPower: '99w', delta: 30 },
@@ -784,9 +831,9 @@
     }
 
     function openArenaMatching(roomType) {
-      const tier = getArenaTier();
-      if (roomType === 'high' && state.arena.tierIndex < 7) {
-        showToast('需要达到「钻石-至尊王者」段位才能匹配高级场', 'warn');
+      const minGold = roomType === 'high' ? 20000000 : 5000000;
+      if (state.gold < minGold) {
+        showToast(`金币不足，进入${roomType === 'high' ? '精英房' : '新手房'}至少需要 ${(minGold / 10000)}W 金币`, 'warn');
         return;
       }
       state.arena.selectedRoom = roomType;
@@ -888,11 +935,19 @@
       state.arena.tierIndex = newTierIdx;
       const newTier = getArenaTier(newTierIdx);
 
-      const coinGain = isWin ? 30 : 15;
+      const rawCoinGain = isWin ? 30 : 15;
+      const remainCap = Math.max(0, state.arena.dailyCoinsLimit - state.arena.dailyCoinsEarned);
+      const coinGain = Math.min(rawCoinGain, remainCap);
+      const hitDailyCap = remainCap <= 0;
+      state.arena.dailyCoinsEarned += coinGain;
       state.arena.coins += coinGain;
+
+      const poolShare = isWin ? 999999999 : 50000000;
+      state.gold += isWin ? 1000000 : 100000;
+
       state.arena.history.unshift({
         room: b.roomLabel,
-        date: '11.26',
+        date: '12.02',
         win: isWin,
         oppName: b.oppName,
         oppPower: '99w',
@@ -909,6 +964,8 @@
         newPts,
         delta,
         coinGain,
+        hitDailyCap,
+        poolShare,
         oppName: b.oppName
       };
       renderModal();
@@ -1941,104 +1998,150 @@
       }
     }
 
-    // 4.5 竞技场大厅
+    // 4.5 竞技场大厅（新版：前三名立绘台 + 右侧5入口 + 底部房间切换）
     function renderArenaLobby(root) {
       const tier = getArenaTier();
+      const nextTier = getArenaTier(Math.min(state.arena.tiers.length - 1, state.arena.tierIndex + 1));
       const ptsPct = Math.min(100, Math.round(((state.arena.points - tier.minPts) / Math.max(1, tier.maxPts - tier.minPts)) * 100));
       const days = Math.floor(state.arena.seasonTimeLeft / 86400);
       const rem = state.arena.seasonTimeLeft % 86400;
       const rewardDot = hasClaimableTierReward();
+      const room = state.arena.roomData[state.arena.selectedRoom] || state.arena.roomData.mid;
+      const preset = state.presets[state.activePreset];
 
       root.innerHTML = `
-        <div class="chapter-bg text-slate-900 flex-1 flex flex-col p-3.5 overflow-hidden">
-          <!-- 顶部标题与赛季倒计时 -->
-          <div class="text-center mb-2">
-            <div class="inline-flex items-center gap-1.5">
-              <h1 class="text-2xl font-black text-slate-800">竞技场大厅</h1>
-              <button id="btn-arena-rule" class="w-6 h-6 rounded-full border-2 border-slate-700 bg-white text-xs font-black flex items-center justify-center hover:bg-amber-50">?</button>
+        <div class="chapter-bg text-slate-900 flex-1 flex flex-col p-2.5 overflow-hidden justify-between">
+          <!-- 顶部货币栏 & 标题 -->
+          <div>
+            <div class="flex justify-end gap-1.5 mb-1">
+              <div class="bg-slate-900 text-amber-300 px-2.5 py-0.5 rounded-full text-[11px] font-black flex items-center gap-1 shadow-xs">
+                <span>🪙</span><span>${(state.gold / 10000).toFixed(1)}W</span>
+              </div>
+              <div class="bg-slate-900 text-rose-300 px-2.5 py-0.5 rounded-full text-[11px] font-black flex items-center gap-1 shadow-xs">
+                <span>💎</span><span>${(state.redGem / 10000).toFixed(1)}W</span>
+              </div>
             </div>
-            <div class="text-[11px] font-bold text-slate-600 tabular-nums">赛季倒计时：${days}天${fmtTimer(rem)}</div>
+
+            <div class="text-center">
+              <div class="inline-flex items-center gap-1.5">
+                <h1 class="text-2xl font-black text-slate-900 leading-none">竞技场大厅</h1>
+                <button id="btn-arena-rule" class="w-5 h-5 rounded-full border-2 border-slate-800 bg-white text-[11px] font-black flex items-center justify-center hover:bg-amber-50">?</button>
+              </div>
+              <div class="text-[11px] font-bold text-slate-600 tabular-nums mt-0.5">${days}天${fmtTimer(rem)}</div>
+            </div>
           </div>
 
-          <!-- 段位与功能入口栏 -->
-          <div class="flex items-center justify-between gap-2 bg-white border-2 border-slate-400 rounded-xl p-2 mb-3 shadow-xs">
+          <!-- 今日代币上限 + 前三名立绘台 + 右侧5按钮 -->
+          <div class="relative flex items-start justify-between gap-1.5 my-1">
+            <!-- 左侧：今日代币上限 -->
+            <div class="flex flex-col items-start shrink-0">
+              <div class="bg-white border border-slate-500 rounded-lg px-1.5 py-1 text-[10px] font-extrabold shadow-xs">
+                <div class="text-slate-700 leading-tight">今日代币上限</div>
+                <div class="flex items-center gap-1 font-black text-amber-600 mt-0.5">
+                  <span>🪙</span><span>${state.arena.dailyCoinsEarned}/${state.arena.dailyCoinsLimit}</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- 中央：前三名立绘展示台 -->
+            <div class="flex-1 flex items-end justify-center gap-1.5 pt-2">
+              ${room.top3.map(p => {
+                const isFirst = p.rank === 1;
+                return `
+                  <div class="flex flex-col items-center ${isFirst ? 'w-[96px] -mt-2 z-10' : 'w-[74px]'}">
+                    <div class="font-black leading-none mb-0.5 ${isFirst ? 'text-xl text-amber-500 drop-shadow' : 'text-base text-slate-700'}">${p.rank}</div>
+                    <div class="w-full rounded-xl border-2 ${isFirst ? 'border-amber-500 h-[126px] shadow-lg' : 'border-slate-600 h-[104px] shadow'} bg-gradient-to-b ${p.bg} p-1 flex flex-col items-center justify-between text-white relative overflow-hidden">
+                      <div class="text-3xl mt-2 drop-shadow">${p.avatar}</div>
+                      <div class="text-[10px] font-black bg-slate-900/60 px-1.5 rounded-full">${p.badge}</div>
+                      <div class="w-full bg-slate-950/75 rounded-lg py-0.5 px-1 text-center">
+                        <div class="text-[9px] text-amber-300 font-bold leading-tight">战力: ${p.power}</div>
+                        <div class="text-[10px] font-black truncate leading-tight">${p.name}</div>
+                      </div>
+                    </div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+
+            <!-- 右侧：5 个独立功能入口 -->
+            <div class="flex flex-col gap-1 shrink-0">
+              <button id="btn-arena-shop" class="px-2 py-1 rounded-lg border border-slate-600 bg-white hover:bg-amber-50 text-[10px] font-extrabold shadow-xs">商店</button>
+              <button id="btn-arena-rank-list" class="px-2 py-1 rounded-lg border border-slate-600 bg-white hover:bg-amber-50 text-[10px] font-extrabold leading-tight shadow-xs">竞技<br>排名</button>
+              <button id="btn-arena-rank-reward" class="px-2 py-1 rounded-lg border border-slate-600 bg-white hover:bg-amber-50 text-[10px] font-extrabold leading-tight shadow-xs">排名<br>奖励</button>
+              <button id="btn-arena-history" class="px-2 py-1 rounded-lg border border-slate-600 bg-white hover:bg-amber-50 text-[10px] font-extrabold leading-tight shadow-xs">挑战<br>记录</button>
+              <button id="btn-arena-tier-reward" class="relative px-2 py-1 rounded-lg border border-slate-600 bg-white hover:bg-amber-50 text-[10px] font-extrabold leading-tight shadow-xs">
+                ${rewardDot ? '<span class="absolute -top-1 -right-1 w-2.5 h-2.5 rounded-full bg-rose-500 border border-white"></span>' : ''}
+                段位<br>奖励
+              </button>
+            </div>
+          </div>
+
+          <!-- 中央准入信息 + 奖池瓜分 + 开始匹配 -->
+          <div class="bg-white/90 border border-slate-400 rounded-2xl p-2.5 space-y-1.5 shadow-xs">
+            <div class="flex items-center justify-between text-[11px] font-bold text-slate-700 px-1">
+              <span>${room.reqPower}</span>
+              <span>${room.reqGold}</span>
+            </div>
+            <button data-arena-pool="${room.id}" class="w-full text-left border border-slate-400 hover:border-amber-500 rounded-xl px-3 py-1.5 bg-slate-50 hover:bg-amber-50/70 transition active:scale-[0.99]">
+              <div class="flex items-center justify-between">
+                <span class="text-xs font-extrabold text-slate-800">奖池瓜分 <span class="text-[10px] text-sky-600 font-bold">查看详情 ›</span></span>
+                <span class="text-[10px] font-black text-rose-600">最高 ${room.maxPct}</span>
+              </div>
+              <div class="text-xl font-black text-slate-900 text-right tabular-nums">${fmtNum(room.poolTotal)}</div>
+            </button>
+            <div class="flex justify-center pt-0.5">
+              <button id="btn-arena-start-match" class="px-8 py-2 rounded-xl border-2 border-slate-700 bg-amber-400 hover:bg-amber-300 font-black text-sm shadow active:scale-95 transition">开始匹配</button>
+            </div>
+          </div>
+
+          <!-- 底部个人信息栏 -->
+          <div class="bg-white border-t-2 border-b border-slate-400 rounded-xl p-2 flex items-center gap-2.5">
+            <div class="relative w-12 h-12 rounded-full border-2 border-slate-600 bg-slate-100 flex items-center justify-center text-xl shrink-0">
+              😎
+              <span class="absolute -bottom-1 text-sm">${tier.icon}</span>
+            </div>
             <div class="flex-1 min-w-0">
-              <div class="flex items-center gap-1 text-xs font-bold text-slate-700 mb-1">
-                <span>段位:</span>
-                <span class="px-2 py-0.5 rounded bg-slate-100 border border-slate-400 font-black text-slate-900">${tier.name}</span>
+              <div class="flex items-center justify-between text-xs font-black text-slate-800 mb-1">
+                <span>排名：${room.myRank}</span>
+                <span class="px-2 py-0.5 rounded border border-slate-400 bg-slate-50 text-[10px]">${tier.name}</span>
+                <span>战力：${fmtNum(preset.power)}</span>
               </div>
               <div class="flex items-center gap-1.5">
-                <span class="text-base">${tier.icon}</span>
                 <div class="flex-1 h-4 bg-slate-200 border border-slate-500 rounded overflow-hidden relative">
                   <div class="h-full bg-amber-300" style="width:${ptsPct}%"></div>
                   <div class="absolute inset-0 flex items-center justify-center text-[10px] font-black text-slate-900 tabular-nums">${state.arena.points}/${tier.maxPts}</div>
                 </div>
+                <span class="text-base shrink-0">${nextTier.icon}</span>
               </div>
-            </div>
-            <div class="flex items-center gap-1 shrink-0">
-              <button id="btn-arena-tier-reward" class="relative px-2 py-1.5 rounded-lg border border-slate-500 bg-slate-50 hover:bg-amber-50 text-[10px] font-extrabold leading-tight">
-                ${rewardDot ? '<span class="absolute -top-1 -right-1 w-2.5 h-2.5 rounded-full bg-rose-500 border border-white"></span>' : ''}
-                段位<br>奖励
-              </button>
-              <button id="btn-arena-shop" class="px-2 py-1.5 rounded-lg border border-slate-500 bg-slate-50 hover:bg-amber-50 text-[10px] font-extrabold leading-tight">竞技<br>商店</button>
-              <button id="btn-arena-history" class="px-2 py-1.5 rounded-lg border border-slate-500 bg-slate-50 hover:bg-amber-50 text-[10px] font-extrabold leading-tight">挑战<br>记录</button>
             </div>
           </div>
 
-          <!-- 场次列表 -->
-          <div class="flex-1 overflow-y-auto space-y-3 no-scrollbar">
-            ${[
-              { id: 'mid', name: '竞技中级场', reqTier: '青铜-钻石', reqPower: '档位：1W-5W', reqGold: '金币要求：500W-1000W' },
-              { id: 'high', name: '竞技高级场', reqTier: '钻石-至尊王者', reqPower: '档位要求：5W-10W', reqGold: '金币要求：2000W-5000W' }
-            ].map(room => `
-              <div class="bg-white border-2 border-slate-700 rounded-2xl p-3 space-y-2 shadow-xs">
-                <div class="flex items-start justify-between gap-2">
-                  <div>
-                    <h2 class="text-lg font-black text-slate-900">${room.name}</h2>
-                    <div class="text-[11px] font-bold text-slate-600 mt-0.5 space-y-0.5">
-                      <div>段位：${room.reqTier}</div>
-                      <div>${room.reqPower}</div>
-                      <div>${room.reqGold}</div>
-                    </div>
-                  </div>
-                  <button data-arena-match="${room.id}" class="px-5 py-2.5 rounded-xl border-2 border-slate-700 bg-amber-400 hover:bg-amber-300 font-black text-sm shadow active:scale-95 transition">匹配</button>
-                </div>
-
-                <button data-arena-pool="${room.id}" class="w-full text-left border border-slate-400 hover:border-amber-500 rounded-xl px-3 py-2 bg-slate-50 hover:bg-amber-50/60 relative transition active:scale-[0.99]">
-                  <div class="flex items-center justify-between">
-                    <span class="text-xs font-extrabold text-slate-700">奖池瓜分 <span class="text-[10px] text-sky-600 font-bold">查看详情 ›</span></span>
-                    <span class="text-[10px] font-black text-rose-600">最高 12%</span>
-                  </div>
-                  <div class="text-xl font-black text-slate-900 text-right tabular-nums">999,999,999</div>
+          <!-- 最底部房间切换栏 -->
+          <div class="grid grid-cols-3 gap-2 pt-1">
+            <button id="btn-arena-back" class="py-2 rounded-xl bg-white border-2 border-slate-500 text-slate-800 font-bold text-xs hover:bg-slate-100 active:scale-95 transition">返回</button>
+            ${['mid', 'high'].map(rId => {
+              const r = state.arena.roomData[rId];
+              const active = state.arena.selectedRoom === rId;
+              return `
+                <button data-select-arena-room="${rId}" class="relative py-2 rounded-xl border-2 ${active ? 'bg-amber-300 border-slate-800 text-slate-900 shadow' : 'bg-slate-200 border-slate-500 text-slate-700 hover:bg-slate-300'} font-black text-xs overflow-hidden transition active:scale-95">
+                  <span class="absolute top-0 right-0 bg-slate-800 text-white text-[8px] font-bold px-1.5 py-0.5 rounded-bl-lg">${r.badge}</span>
+                  ${r.title}
                 </button>
-
-                <div class="pt-0.5 border-t border-slate-200">
-                  <button data-arena-rank="${room.id}" class="px-4 py-1 rounded-lg border border-slate-500 bg-white hover:bg-slate-100 text-xs font-extrabold">排行</button>
-                </div>
-              </div>
-            `).join('')}
-          </div>
-
-          <div class="pt-2">
-            <button id="btn-arena-back" class="px-6 py-2 rounded-xl bg-white border-2 border-slate-500 text-slate-800 font-bold text-sm hover:bg-slate-100 active:scale-95 transition">返回</button>
+              `;
+            }).join('')}
           </div>
         </div>
       `;
 
-      document.getElementById('btn-arena-back').addEventListener('click', () => {
-        state.screen = 'lobby';
-        render();
-      });
-      document.getElementById('btn-arena-rule').addEventListener('click', () => {
-        state.modal = { type: 'arena_rule' };
+      document.getElementById('btn-arena-back').addEventListener('click', () => { state.screen = 'lobby'; render(); });
+      document.getElementById('btn-arena-rule').addEventListener('click', () => { state.modal = { type: 'arena_rule' }; renderModal(); });
+      document.getElementById('btn-arena-shop').addEventListener('click', () => { state.modal = { type: 'arena_shop' }; renderModal(); });
+      document.getElementById('btn-arena-rank-list').addEventListener('click', () => {
+        state.modal = { type: 'arena_rank_list', room: state.arena.selectedRoom };
         renderModal();
       });
-      document.getElementById('btn-arena-tier-reward').addEventListener('click', () => {
-        state.modal = { type: 'arena_tier_rewards' };
-        renderModal();
-      });
-      document.getElementById('btn-arena-shop').addEventListener('click', () => {
-        state.modal = { type: 'arena_shop' };
+      document.getElementById('btn-arena-rank-reward').addEventListener('click', () => {
+        state.modal = { type: 'arena_rank_reward', room: state.arena.selectedRoom };
         renderModal();
       });
       document.getElementById('btn-arena-history').addEventListener('click', () => {
@@ -2046,19 +2149,23 @@
         state.modal = { type: 'arena_history' };
         renderModal();
       });
-      root.querySelectorAll('[data-arena-match]').forEach(btn => {
-        btn.addEventListener('click', () => openArenaMatching(btn.getAttribute('data-arena-match')));
+      document.getElementById('btn-arena-tier-reward').addEventListener('click', () => {
+        state.modal = { type: 'arena_tier_rewards' };
+        renderModal();
       });
-      root.querySelectorAll('[data-arena-rank]').forEach(btn => {
-        btn.addEventListener('click', () => {
-          state.modal = { type: 'arena_rank', tab: 'rank', room: btn.getAttribute('data-arena-rank') };
-          renderModal();
-        });
+      document.getElementById('btn-arena-start-match').addEventListener('click', () => {
+        openArenaMatching(state.arena.selectedRoom);
       });
       root.querySelectorAll('[data-arena-pool]').forEach(btn => {
         btn.addEventListener('click', () => {
           state.arena.poolRoom = btn.getAttribute('data-arena-pool');
           state.screen = 'arena_pool';
+          render();
+        });
+      });
+      root.querySelectorAll('[data-select-arena-room]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.arena.selectedRoom = btn.getAttribute('data-select-arena-room');
           render();
         });
       });
@@ -2148,7 +2255,6 @@
             <!-- ========== 上半部分：敌方完整战斗区域 ========== -->
             <div class="bg-gradient-to-b from-rose-50 to-slate-50 border-b-2 border-slate-400 p-2.5 pt-3">
               <div class="flex flex-col items-end text-[10px] font-black text-slate-700 mb-1">
-                <div class="bg-white border border-slate-400 rounded-full px-2 py-0.5 mb-0.5">🪙 ${fmtNum(b.oppGold)}</div>
                 <div>档位：${b.oppCannon}</div>
                 <div>段位：${b.oppTierName}</div>
               </div>
@@ -3040,6 +3146,15 @@
               </div>
             </div>
 
+            <!-- 奖池瓜分 -->
+            <div class="border border-slate-400 rounded-xl p-2.5 bg-amber-50/40">
+              <div class="text-xs font-extrabold text-slate-700 mb-1.5">奖池瓜分</div>
+              <div class="flex items-center justify-center gap-4">
+                <span class="px-3 py-1.5 rounded-lg border border-slate-400 bg-white text-xs font-black">🪙 金币</span>
+                <span class="text-xl font-black text-slate-900 tabular-nums">${fmtNum(m.poolShare)}</span>
+              </div>
+            </div>
+
             <!-- 竞技奖励与段位变化 -->
             <div class="border border-slate-400 rounded-xl p-3 bg-slate-50 space-y-2">
               <div class="text-xs font-extrabold text-slate-700">竞技奖励</div>
@@ -3055,7 +3170,7 @@
               <div class="flex justify-center">
                 <div class="px-3 py-1.5 rounded-lg border border-slate-400 bg-white text-center">
                   <div class="text-[11px] font-bold">🪙 竞技币</div>
-                  <div class="text-xs font-black text-amber-600">${m.coinGain}</div>
+                  <div class="text-xs font-black ${m.hitDailyCap ? 'text-slate-400' : 'text-amber-600'}">${m.hitDailyCap ? '已达今日上限' : m.coinGain}</div>
                 </div>
               </div>
             </div>
@@ -3075,99 +3190,172 @@
         });
         document.getElementById('m-aset-back').addEventListener('click', () => exitBattleTo('arena_lobby'));
       }
-      else if (m.type === 'arena_rank') {
-        const isRewardTab = m.tab === 'reward';
+      else if (m.type === 'arena_rank_list') {
         const myTier = getArenaTier();
+        const roomObj = state.arena.roomData[m.room || state.arena.selectedRoom];
         mRoot.innerHTML = `
           <div class="w-full bg-white text-slate-900 rounded-2xl p-3.5 shadow-2xl border-2 border-slate-700 flex flex-col max-h-[82vh]">
             <div class="flex items-center justify-between mb-2">
-              <div class="w-6"></div>
-              <h2 class="text-xl font-black">${isRewardTab ? '竞技榜奖励' : '竞技排行榜'}</h2>
+              <span class="text-[10px] font-black px-2 py-0.5 rounded bg-slate-100 border border-slate-300">${roomObj.badge}</span>
+              <h2 class="text-xl font-black">竞技排行榜</h2>
               <button id="m-arank-close" class="w-7 h-7 rounded-lg bg-rose-500 text-white font-black text-sm">✕</button>
             </div>
-
             <div class="flex-1 overflow-y-auto space-y-1.5 pr-0.5 no-scrollbar">
-              ${!isRewardTab ? [1, 2, 3, 4, 5].map(rank => `
+              ${roomObj.top3.slice().sort((a, b) => a.rank - b.rank).map(p => `
+                <div class="flex items-center justify-between border border-amber-400 bg-amber-50/40 rounded-lg px-2.5 py-1.5 text-xs">
+                  <div class="flex items-center gap-2">
+                    <span class="w-6 h-6 rounded-full bg-amber-300 border border-slate-600 flex items-center justify-center font-black">${p.rank}</span>
+                    <span class="w-8 h-8 rounded border border-slate-400 bg-white flex items-center justify-center">${p.avatar}</span>
+                    <span class="font-black">${p.name}</span>
+                  </div>
+                  <div class="text-right text-[11px] font-bold">
+                    <div>战力: ${p.power}</div>
+                    <div class="text-slate-500">${100000 - p.rank * 120}</div>
+                  </div>
+                </div>
+              `).join('')}
+              ${[4, 5, 6].map(rank => `
                 <div class="flex items-center justify-between border border-slate-400 rounded-lg px-2.5 py-1.5 text-xs">
                   <div class="flex items-center gap-2">
                     <span class="w-6 h-6 rounded-full border border-slate-500 flex items-center justify-center font-black">${rank}</span>
                     <span class="w-8 h-8 rounded border border-slate-400 bg-slate-100 flex items-center justify-center">😎</span>
-                    <span class="font-bold">菠萝五个字</span>
+                    <span class="font-bold">挑战者${rank}号</span>
                   </div>
                   <div class="text-right text-[11px] font-bold">
                     <div>至尊巅峰25阶</div>
                     <div class="text-slate-500">${100000 - rank * 120}</div>
                   </div>
                 </div>
-              `).join('') : `
-                <div class="grid grid-cols-4 border border-slate-400 text-[11px] font-bold text-center bg-slate-100 py-1">
-                  <div>排名</div><div class="col-span-3">奖励</div>
-                </div>
-                ${[
-                  { r: '1', items: ['🪙 999W', '💎 999W', '👑 称号'] },
-                  { r: '2', items: ['🪙 500W', '💎 100W', '👑 称号'] },
-                  { r: '3', items: ['🪙 100W', '💎 50W', '👑 称号'] },
-                  { r: '4-10', items: ['🪙 50W', '💎 5W'] }
-                ].map(row => `
-                  <div class="flex items-center justify-between border border-slate-400 rounded-lg px-2.5 py-2 text-xs">
-                    <span class="px-2 py-0.5 rounded-full border border-slate-400 font-black">${row.r}</span>
-                    <div class="flex gap-1.5">${row.items.map(it => `<span class="px-2 py-1 rounded border border-slate-300 bg-slate-50 text-[10px] font-bold">${it}</span>`).join('')}</div>
-                  </div>
-                `).join('')}
-              `}
+              `).join('')}
             </div>
-
-            <!-- 底部吸底本人栏 -->
             <div class="mt-2 bg-amber-200/80 border border-amber-500 rounded-lg px-2.5 py-1.5 flex items-center justify-between text-xs font-extrabold">
               <div class="flex items-center gap-2">
-                <span class="w-6 h-6 rounded-full bg-white border border-slate-500 flex items-center justify-center">75</span>
-                ${!isRewardTab ? '<span>我方（当前）</span>' : '<span>当前排名预期奖励</span>'}
+                <span class="w-6 h-6 rounded-full bg-white border border-slate-500 flex items-center justify-center">${roomObj.myRank}</span>
+                <span>我方（当前）</span>
               </div>
               <div class="text-right text-[11px]">
-                ${!isRewardTab ? `<div>${myTier.name}</div><div>${state.arena.points}</div>` : '<span>🪙 金币 20W</span>'}
+                <div>${myTier.name}</div><div>${state.arena.points}</div>
               </div>
-            </div>
-
-            <div class="flex justify-end gap-1.5 mt-2">
-              <button id="m-arank-tab-rank" class="px-4 py-1 rounded-lg border border-slate-600 text-xs font-extrabold ${!isRewardTab ? 'bg-amber-300' : 'bg-white'}">排行</button>
-              <button id="m-arank-tab-reward" class="px-4 py-1 rounded-lg border border-slate-600 text-xs font-extrabold ${isRewardTab ? 'bg-amber-300' : 'bg-white'}">奖励</button>
             </div>
           </div>
         `;
         document.getElementById('m-arank-close').addEventListener('click', () => { state.modal = null; renderModal(); });
-        document.getElementById('m-arank-tab-rank').addEventListener('click', () => { state.modal.tab = 'rank'; renderModal(); });
-        document.getElementById('m-arank-tab-reward').addEventListener('click', () => { state.modal.tab = 'reward'; renderModal(); });
+      }
+      else if (m.type === 'arena_rank_reward') {
+        const roomObj = state.arena.roomData[m.room || state.arena.selectedRoom];
+        mRoot.innerHTML = `
+          <div class="w-full bg-white text-slate-900 rounded-2xl p-3.5 shadow-2xl border-2 border-slate-700 flex flex-col max-h-[82vh]">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-[10px] font-black px-2 py-0.5 rounded bg-slate-100 border border-slate-300">${roomObj.badge}</span>
+              <h2 class="text-xl font-black">排名奖励</h2>
+              <button id="m-arw-close" class="w-7 h-7 rounded-lg bg-rose-500 text-white font-black text-sm">✕</button>
+            </div>
+            <div class="grid grid-cols-4 border border-slate-400 text-[11px] font-bold text-center bg-slate-100 py-1 mb-1.5">
+              <div>排名</div><div class="col-span-3">奖励</div>
+            </div>
+            <div class="flex-1 overflow-y-auto space-y-1.5 pr-0.5 no-scrollbar">
+              ${[
+                { r: '1', items: ['🪙 999W', '💎 999W', '👑 称号'] },
+                { r: '2', items: ['🪙 500W', '💎 100W', '👑 称号'] },
+                { r: '3', items: ['🪙 100W', '💎 50W', '👑 称号'] },
+                { r: '4-10', items: ['🪙 50W', '💎 5W'] },
+                { r: '11-100', items: ['🪙 30W', '💎 2W'] }
+              ].map(row => `
+                <div class="flex items-center justify-between border border-slate-400 rounded-lg px-2.5 py-2 text-xs">
+                  <span class="px-2 py-0.5 rounded-full border border-slate-400 font-black">${row.r}</span>
+                  <div class="flex gap-1.5">${row.items.map(it => `<span class="px-2 py-1 rounded border border-slate-300 bg-slate-50 text-[10px] font-bold">${it}</span>`).join('')}</div>
+                </div>
+              `).join('')}
+            </div>
+            <div class="mt-2 bg-amber-200/80 border border-amber-500 rounded-lg px-2.5 py-1.5 flex items-center justify-between text-xs font-extrabold">
+              <div class="flex items-center gap-2">
+                <span class="w-6 h-6 rounded-full bg-white border border-slate-500 flex items-center justify-center">${roomObj.myRank}</span>
+                <span>当前排名预期奖励</span>
+              </div>
+              <span class="text-[11px]">🪙 金币 20W</span>
+            </div>
+          </div>
+        `;
+        document.getElementById('m-arw-close').addEventListener('click', () => { state.modal = null; renderModal(); });
       }
       else if (m.type === 'arena_shop') {
         mRoot.innerHTML = `
-          <div class="w-full bg-amber-50 text-slate-900 rounded-2xl p-3.5 shadow-2xl border-2 border-slate-700 flex flex-col max-h-[82vh]">
+          <div class="w-full bg-amber-50 text-slate-900 rounded-2xl p-3.5 shadow-2xl border-2 border-slate-700 flex flex-col max-h-[84vh]">
             <div class="flex items-center justify-between mb-2">
               <div class="bg-slate-800 text-amber-300 px-2.5 py-1 rounded-full text-xs font-black">🪙 ${fmtNum(state.arena.coins)}</div>
               <h2 class="text-base font-black text-slate-800">竞技场商店</h2>
               <button id="m-ashop-close" class="w-7 h-7 rounded-lg bg-rose-500 text-white font-black text-sm">✕</button>
             </div>
-            <div class="flex-1 overflow-y-auto grid grid-cols-3 gap-2 py-1 no-scrollbar">
-              ${state.arena.shopItems.map(it => {
-                const unlocked = state.arena.tierIndex >= it.reqTier;
-                const reqTierObj = getArenaTier(it.reqTier);
-                return `
-                  <button data-shop-buy="${it.id}" class="relative rounded-xl border-2 ${unlocked ? (it.quality === 'purple' ? 'border-purple-400 bg-purple-50' : 'border-sky-400 bg-sky-50') : 'border-slate-500 bg-slate-300/80'} p-1.5 flex flex-col items-center text-center transition active:scale-95">
-                    ${!unlocked ? '<span class="absolute top-1 right-1 text-xs">🔒</span>' : ''}
-                    <div class="text-[10px] font-extrabold text-slate-800 truncate w-full">${it.name}</div>
-                    <div class="text-2xl my-1">${it.icon}</div>
-                    <div class="text-[9px] font-bold text-slate-600">每日限购(${it.limit}/${it.maxLimit})</div>
-                    ${unlocked ? `
-                      <div class="mt-1 w-full py-0.5 rounded bg-slate-800 text-amber-300 text-[10px] font-black">${it.limit > 0 ? `🪙 ${it.price}` : '已售罄'}</div>
-                    ` : `
-                      <div class="mt-1 w-full py-0.5 rounded bg-slate-700 text-white text-[9px] font-bold">${reqTierObj.icon}${reqTierObj.name}解锁</div>
-                    `}
-                  </button>
-                `;
-              }).join('')}
+
+            <div class="flex-1 overflow-y-auto space-y-2.5 pr-0.5 no-scrollbar">
+              <!-- 今日特惠区域（3个随机道具，明日刷新） -->
+              <div class="bg-gradient-to-b from-amber-100 to-orange-50 border-2 border-amber-400 rounded-xl p-2">
+                <div class="flex items-center justify-between mb-1.5">
+                  <span class="text-xs font-black text-amber-900">🔥 今日特惠 <span class="text-[10px] font-bold text-amber-700">（每日随机3件）</span></span>
+                  <button id="m-ashop-nextday" class="px-2 py-0.5 rounded-md bg-white border border-amber-500 text-[10px] font-extrabold text-amber-800 hover:bg-amber-200 transition">模拟明日刷新</button>
+                </div>
+                <div class="grid grid-cols-3 gap-2">
+                  ${state.arena.dailySpecials.map(sp => `
+                    <button data-shop-special="${sp.id}" class="relative rounded-xl border-2 border-amber-500 bg-white p-1.5 flex flex-col items-center text-center shadow-xs transition active:scale-95">
+                      <span class="absolute -top-1.5 -right-1 bg-rose-500 text-white text-[8px] font-black px-1.5 rounded-full">特惠</span>
+                      <div class="text-[10px] font-extrabold text-slate-800 truncate w-full">${sp.name}</div>
+                      <div class="text-xl my-1">${sp.icon}<span class="text-[10px] font-black text-slate-600 ml-0.5">x${sp.qty}</span></div>
+                      <div class="text-[9px] font-bold text-rose-600">日限购(${sp.limit}/${sp.maxLimit})</div>
+                      <div class="mt-1 w-full py-0.5 rounded ${sp.limit > 0 ? 'bg-amber-400 text-slate-900' : 'bg-slate-400 text-white'} text-[10px] font-black">
+                        ${sp.limit > 0 ? `🪙 ${sp.price}` : '已售罄'}
+                      </div>
+                    </button>
+                  `).join('')}
+                </div>
+              </div>
+
+              <!-- 常规商品区域（日/月/本轮限购，固定不换） -->
+              <div>
+                <div class="text-xs font-black text-slate-700 mb-1.5 px-0.5">常规限购商品</div>
+                <div class="grid grid-cols-3 gap-2">
+                  ${state.arena.shopItems.map(it => {
+                    const unlocked = state.arena.tierIndex >= it.reqTier;
+                    const reqTierObj = getArenaTier(it.reqTier);
+                    const limitColor = it.limitType === '本轮限购' ? 'text-purple-700' : it.limitType === '月限购' ? 'text-sky-700' : 'text-slate-600';
+                    return `
+                      <button data-shop-buy="${it.id}" class="relative rounded-xl border-2 ${unlocked ? (it.quality === 'purple' ? 'border-purple-400 bg-purple-50' : 'border-sky-400 bg-sky-50') : 'border-slate-500 bg-slate-300/80'} p-1.5 flex flex-col items-center text-center transition active:scale-95">
+                        ${!unlocked ? '<span class="absolute top-1 right-1 text-xs">🔒</span>' : ''}
+                        <div class="text-[10px] font-extrabold text-slate-800 truncate w-full">${it.name}</div>
+                        <div class="text-2xl my-1">${it.icon}</div>
+                        <div class="text-[9px] font-bold ${limitColor}">${it.limitType}(${it.limit}/${it.maxLimit})</div>
+                        ${unlocked ? `
+                          <div class="mt-1 w-full py-0.5 rounded bg-slate-800 text-amber-300 text-[10px] font-black">${it.limit > 0 ? `🪙 ${it.price}` : '已售罄'}</div>
+                        ` : `
+                          <div class="mt-1 w-full py-0.5 rounded bg-slate-700 text-white text-[9px] font-bold">${reqTierObj.icon}${reqTierObj.name}解锁</div>
+                        `}
+                      </button>
+                    `;
+                  }).join('')}
+                </div>
+              </div>
             </div>
           </div>
         `;
         document.getElementById('m-ashop-close').addEventListener('click', () => { state.modal = null; renderModal(); });
+        document.getElementById('m-ashop-nextday').addEventListener('click', () => {
+          const picked = [...state.arena.specialPool].sort(() => Math.random() - 0.5).slice(0, 3).map(x => ({ ...x, limit: x.maxLimit }));
+          state.arena.dailySpecials = picked;
+          state.arena.shopItems.forEach(it => { if (it.limitType === '日限购') it.limit = it.maxLimit; });
+          showToast('已模拟次日刷新：今日特惠已随机更换3件，日限购次数已重置', 'success');
+          renderModal();
+        });
+        mRoot.querySelectorAll('[data-shop-special]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const sp = state.arena.dailySpecials.find(x => x.id === btn.getAttribute('data-shop-special'));
+            if (!sp) return;
+            if (sp.limit <= 0) { showToast('今日特惠限购已用完'); return; }
+            if (state.arena.coins < sp.price) { showToast('竞技币不足', 'warn'); return; }
+            state.arena.coins -= sp.price;
+            sp.limit--;
+            showToast(`购买特惠成功：${sp.name} x${sp.qty}`, 'success');
+            renderModal();
+          });
+        });
         mRoot.querySelectorAll('[data-shop-buy]').forEach(btn => {
           btn.addEventListener('click', () => {
             const it = state.arena.shopItems.find(x => x.id === btn.getAttribute('data-shop-buy'));
@@ -3176,7 +3364,7 @@
               showToast(`需达到「${getArenaTier(it.reqTier).name}」解锁`, 'warn');
               return;
             }
-            if (it.limit <= 0) { showToast('今日限购已用完'); return; }
+            if (it.limit <= 0) { showToast(`${it.limitType}次数已用完`); return; }
             if (state.arena.coins < it.price) { showToast('竞技币不足', 'warn'); return; }
             state.arena.coins -= it.price;
             it.limit--;
